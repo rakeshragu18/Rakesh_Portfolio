@@ -13,6 +13,7 @@ import { Contact } from './components/Contact';
 import { Footer } from './components/Footer';
 import { BackToTop } from './components/BackToTop';
 import { NotFound } from './components/NotFound';
+import { RockyChatbot } from './components/RockyChatbot';
 
 const VALID_ROOT_PATHS = new Set(['/', '/index.html']);
 
@@ -115,6 +116,8 @@ export default function App() {
           <Contact resumeAvailable={resumeAvailable} />
         </main>
       )}
+
+            {!isNotFound && <RockyChatbot />}
 
       <Footer />
       <BackToTop />
