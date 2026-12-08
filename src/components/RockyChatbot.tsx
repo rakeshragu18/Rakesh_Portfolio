@@ -178,26 +178,6 @@ export function RockyChatbot() {
                   <div className="rocky-markdown">
                     <ReactMarkdown>{message.content}</ReactMarkdown>
                   </div>
-
-                  {message.sources && message.sources.length > 0 && (
-                    <div className="rocky-sources">
-                      <span className="rocky-sources-heading">
-                        Sources
-                      </span>
-
-                      {message.sources.map((source, index) => (
-                        <div
-                          className="rocky-source"
-                          key={`${source.file}-${index}`}
-                        >
-                          <span>{source.file}</span>
-                          {source.section && (
-                            <small>{source.section}</small>
-                          )}
-                        </div>
-                      ))}
-                    </div>
-                  )}
                 </div>
               </div>
             ))}
