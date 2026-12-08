@@ -1,6 +1,9 @@
 import ReactMarkdown from "react-markdown";
 import { useEffect, useRef, useState } from 'react';
 import './RockyChatbot.css';
+function hideSources(content: string): string {
+  return content.replace(/\n#{1,3}\s*Sources\b[\s\S]*$/i, '').trim();
+}
 
 const API_URL =
   'https://rocky-ai-rag-api.rakeshragu18.workers.dev/api/chat';
@@ -176,7 +179,7 @@ export function RockyChatbot() {
                   }`}
                 >
                   <div className="rocky-markdown">
-                    <ReactMarkdown>{message.content}</ReactMarkdown>
+                    <ReactMarkdown>{hideSources(message.content)}</ReactMarkdown>
                   </div>
                 </div>
               </div>
