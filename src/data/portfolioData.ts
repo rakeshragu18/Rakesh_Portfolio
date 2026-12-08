@@ -312,7 +312,7 @@ export const PROJECTS: ProjectCaseStudy[] = [
       'Retrieval and answer evaluation',
     ],
     technologies: ['Supabase', 'PostgreSQL', 'pgvector', 'Gemini API', 'Embeddings', 'RAG'],
-    status: 'In development (not publicly deployed or production-ready).',
+    status: 'Completed – MVP publicly deployed and accessible',
     screenshotCaption:
       'Space reserved for Rocky AI development screenshots and RAG evaluation snapshots once completed.',
     workflowSteps: [
